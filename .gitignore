@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+env/
+
+# Data (too large for GitHub)
+AACT/
+*.db
+
+# Keep output CSVs but not raw data CSVs
+# output/results_*.csv are committed
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+data/aact_files/
+output/trialformer_phase1.csv
+output/trialformer_phase2.csv
